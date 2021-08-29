@@ -1,1 +1,1 @@
-Welcome to the MicrOS wiki!
+Welcome to the micrOS wiki!
